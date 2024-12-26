@@ -24,5 +24,8 @@ The open verses will display like browser tabs across the app bar.
 
 <img width="582" alt="Screenshot 2024-12-26 at 13 41 46" src="https://github.com/user-attachments/assets/3b1c1544-053b-473a-b04f-eadec438ddc0" />
 
-- The open tap will be highlighted and have an x to close it. 
+- The open tab will be highlighted and have an x to close it. 
 - The tabs can also be dragged to reorder.
+- A new tab will show the book/chapter selector.
+- When a chapter has been selected, the tab will show the text for that chapter.
+- Single tapping the text will hide the app bar and enter full screen mode.
