@@ -9,9 +9,7 @@ The superscript verse numbers and footnote letters could be done with a [transfo
 
 Another requirement will be highlighting/selecting without including non-scripture header titles.
 
-### Potential solution
-
-Develop a custom text painting widget:
+One potential solution is to develop a custom text painting widget:
 
 - It will take in a list of USFM markers and text, which it will use to format and layout the text in the given size constraints.
 - This will require making each word a `Paragraph` object and then measuring and laying out each line.
