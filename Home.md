@@ -4,27 +4,19 @@ This document describes the current progress and future goals for the BSB mobile
 
 ## Current progress
 
-With version 0.1.0, the full text of the BSB is now viewable. The app is available as an APK to anyone who would like a link.
-
-## Near term goals
-
-Allow comfortable use:
-
-- Larger font size
-- Dark mode
-- Button to go to the next chapter
-- Verse numbers
+The app is already usable and there is progress to version 1.0. It is available as an APK to anyone who would like a link.
 
 ## Minimum content before publishing to the app stores
 
 - Menu drawer with Settings, About, Feedback, Privacy
 - Settings: Dark/Light mode, font size
+- Swipe to change chapters.
 - Video demonstrating how to use the app
 
 ## Desired content for the full app
 
 - Custom UI layout for pixel perfect text rendering (correct indentation for all USFM markers). The standard is the printed BSB.
-- Highlighting
+- Highlighting (perhaps by topic)
 - Full screen mode
 - Note-taking
 - Tabs for different open books/chapters
