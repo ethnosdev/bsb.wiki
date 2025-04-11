@@ -6,11 +6,12 @@ This document describes the current progress and future goals for the BSB mobile
 
 The app is fully usable with essential features.
 
+In order to get highlighting to work, the chapter text layout needs a full rewrite, which may take a while. However, this will also allow more custom indentation to match the USFM standard.
+
 ## Desired content for the full app
 
 These are the next features in approximate priority order:
 
-- Greek/Hebrew easy source lookup
 - Highlighting
 - Full text search
 - Tap cross reference to open in popup
