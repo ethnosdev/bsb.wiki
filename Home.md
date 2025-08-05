@@ -33,4 +33,4 @@ These are the next features in approximate priority order:
 - Maps (general maps, location maps where if you click a place name in the text it will show you on a map)
 - Charts (genealogy, weights and measures, etc)
 - Reading plans
-- Sharable verse images
+- ~Sharable verse images~ (Keep the app simple without unnecessary features)
