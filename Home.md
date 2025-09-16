@@ -6,7 +6,7 @@ This document describes the current progress and future goals for the BSB mobile
 
 The app is fully usable with essential features.
 
-In order to get highlighting to work, the chapter text layout needs a full rewrite, which may take a while. However, this will also allow more custom indentation to match the USFM standard.
+In order to get highlighting to work, the chapter text layout needs a full rewrite, which may take a while. However, this will also allow more custom indentation to match the USFM standard. Very early work on this is being extracted into a separate package [here](https://github.com/ethnosdev/scripture).
 
 ## Desired content for the full app
 
