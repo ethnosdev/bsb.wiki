@@ -13,14 +13,13 @@ The most recent step has been to extract text layout into a separate reusable pa
 These are the next features in approximate priority order:
 
 - Highlighting
-- Full text search
-- Tap cross reference to open in popup
+- Note-taking
+- Topical index
 - Tabs for different open books/chapters
-- Full screen mode
+- Full text search
 - Play chapter audio
 - Playlists
-- Note-taking
-- Correct indentation for all USFM markers. The standard is the printed BSB.
+- Full screen mode
 
 ## Long-term goal
 
@@ -28,7 +27,6 @@ These are the next features in approximate priority order:
 
 ## Nice-to-have but optional features
 
-- Topical index
 - Commentaries (written and audio)
 - Maps (general maps, location maps where if you click a place name in the text it will show you on a map)
 - Charts (genealogy, weights and measures, etc)
