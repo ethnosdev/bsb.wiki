@@ -12,8 +12,6 @@ The most recent step has been to extract text layout into a separate reusable pa
 
 These are the next features in approximate priority order:
 
-- Highlighting
-- Note-taking
 - Topical index
 - Tabs for different open books/chapters
 - Full text search
@@ -31,4 +29,3 @@ These are the next features in approximate priority order:
 - Maps (general maps, location maps where if you click a place name in the text it will show you on a map)
 - Charts (genealogy, weights and measures, etc)
 - Reading plans
-- ~Sharable verse images~ (Keep the app simple without unnecessary features)
