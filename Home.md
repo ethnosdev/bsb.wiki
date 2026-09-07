@@ -12,8 +12,6 @@ The most recent step has been to extract text layout into a separate reusable pa
 
 These are the next features in approximate priority order:
 
-- Topical index
-- Tabs for different open books/chapters
 - Full text search
 - Play chapter audio
 - Playlists
