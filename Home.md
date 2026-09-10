@@ -4,26 +4,20 @@ This document describes the current progress and future goals for the BSB mobile
 
 ## Current progress
 
-The app is fully usable with essential features.
+The app is fully usable with essential features. Version 2.0 added most of the additionally desired features as well.
 
-The most recent step has been to extract text layout into a separate reusable package ([here](https://github.com/ethnosdev/scripture)). This also paves the way to support highlighting.
+There are several github issues that need resolving.
 
-## Desired content for the full app
+## Nice-to-have but optional features
 
-These are the next features in approximate priority order:
-
-- Full text search
-- Play chapter audio
 - Playlists
 - Full screen mode
+- Commentaries (written and audio)
+- Maps (general maps, location maps where if you click a place name in the text it will show you on a map)
+- Charts (genealogy, weights and measures, etc)
+- Reading plans
 
 ## Long-term goal
 
 - Extract the UI components into a package that can be used to create other Bible apps.
 
-## Nice-to-have but optional features
-
-- Commentaries (written and audio)
-- Maps (general maps, location maps where if you click a place name in the text it will show you on a map)
-- Charts (genealogy, weights and measures, etc)
-- Reading plans
